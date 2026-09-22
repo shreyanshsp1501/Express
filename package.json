@@ -1,0 +1,16 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "A simple Node.js HTTP server demonstrating basic routing and handling of GET, POST, and PATCH requests using the built-in HTTP module.",
+  "license": "ISC",
+  "author": "shreyansh",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
