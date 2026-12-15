@@ -4,7 +4,7 @@ const app = express()
 //     res.send("mera naam bangad billa hai")
 // })
 // const PORT = 3000
-// app.listen(PORT ,()=>{
+app.listen(PORT ,()=>{
 //     console.log("Server is running...");
 // })
 
