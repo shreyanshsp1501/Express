@@ -39,4 +39,3 @@ const server = http.createServer((req, res) => {
 server.listen(3001, () => {
     console.log("HTTP Server running on port 3001");
 });
-
