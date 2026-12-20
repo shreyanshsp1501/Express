@@ -32,7 +32,6 @@ const server = http.createServer((req, res) => {
     else if (req.method === "PATCH" && req.url === "/users") {
         res.end("PATCH Request");
     }
-
     else {
         res.end("Page Not Found");
     }
